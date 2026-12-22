@@ -6,7 +6,7 @@ Computer Science graduate from Reichman University with hands-on experience in s
 
 Interested in building reliable software and applied AI solutions. Open to entry-level engineering opportunities.
 
-## Featured project — FilterVision
+## Featured project - FilterVision
 
 An independent mixed reality proof of concept designed to reduce first responders' exposure to distressing visual content through real-time person segmentation and visual masking.
 
