@@ -1,4 +1,4 @@
-# Adam Zowde
+# Zowde Adam
 
 **Computer Science Graduate | Software Engineering · Systems · AI**
 
